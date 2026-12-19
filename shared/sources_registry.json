@@ -1,0 +1,182 @@
+{
+  "district": {
+    "zh": "江岸区政府 · 文物保护单位名录",
+    "en": "Jiang’an District register of protected sites",
+    "url": "https://www.jiangan.gov.cn/jaxxw/zfxxgk/fdzdgk/shgysy_41394/ggwhtyly/ggwhtyfw/202312/t20231215_2320835.shtml",
+    "kind": "public"
+  },
+  "revival": {
+    "zh": "武汉市政府 · 巴公房子复活记",
+    "en": "Wuhan city archive · Restoring Bagong House",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202205/t20220525_1976737.shtml",
+    "kind": "public"
+  },
+  "design": {
+    "zh": "武汉文史资料 2024 年第 3 期 · 胡全志《“巴公房子”百年石刻及“巴公”探秘》",
+    "en": "Wuhan historical journal · Hu Quanzhi on the carved stone at Bagong House",
+    "url": "https://www.whzx.gov.cn/zxzl/wsl/whwszl/202404/P020240408378088065982.pdf#page=52",
+    "kind": "public"
+  },
+  "tea": {
+    "zh": "澎湃号 · 胡榴明访谈（投资年份）",
+    "en": "The Paper · Interview with Hu Liuming on the original investment",
+    "url": "https://www.thepaper.cn/newsDetail_forward_22608693",
+    "kind": "public"
+  },
+  "site": {
+    "zh": "江岸区政府 · 巴公房子保护修缮工程",
+    "en": "Jiang’an District · Project boundaries",
+    "url": "https://www.jiangan.gov.cn/jaxxw/jazx/jayw_1/202108/t20210809_1756130.shtml",
+    "kind": "public"
+  },
+  "pin": {
+    "zh": "高德地图 · 武汉风貌巴公邸酒店",
+    "en": "Amap · Hotel entrance area",
+    "url": "https://www.amap.com/place/B0JU3C3BHI",
+    "kind": "public"
+  },
+  "hotel": {
+    "zh": "武汉市政府 · 武汉老房子活化成“顶流”",
+    "en": "City of Wuhan · Historic buildings in new use",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202504/t20250416_2567415.shtml",
+    "kind": "public"
+  },
+  "rooms": {
+    "zh": "武汉市政府 · 中国日报聚焦江岸",
+    "en": "China Daily on Jiang’an, via the City of Wuhan",
+    "url": "https://www.wuhan.gov.cn/sy/kwh/202607/t20260706_2817301.shtml",
+    "kind": "public"
+  },
+  "gallery": {
+    "zh": "武汉市政府 · 百年巴公房子变身酒店对外开放",
+    "en": "City of Wuhan · The hotel and exhibition open to visitors",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202412/t20241206_2494358.shtml",
+    "kind": "public"
+  },
+  "hours": {
+    "zh": "搜狐号 · 巴公房子打卡指南（第三方，时段请复核）",
+    "en": "Visitor guide on Sohu · Third-party hours, subject to change",
+    "url": "https://www.sohu.com/a/977983195_121123856",
+    "kind": "public"
+  },
+  "walk": {
+    "zh": "青山区政府 · 黎黄陂路步行交通指南",
+    "en": "Qingshan District · Walking from Dazhi Road",
+    "url": "https://www.qingshan.gov.cn/ztdh/jtaq/202404/t20240429_2395513.shtml",
+    "kind": "public"
+  },
+  "line6": {
+    "zh": "湖北省公安厅 · 轨道交通 6 号线大智路站",
+    "en": "Hubei public transit police · Dazhi Road on Line 6",
+    "url": "https://gat.hubei.gov.cn/bmdt/dtyw/202511/t20251103_5803319.shtml",
+    "kind": "public"
+  },
+  "aug": {
+    "zh": "东西湖区政府文史资料 · 八七会议会址",
+    "en": "Dongxihu District archive · August 7 Meeting site",
+    "url": "https://www.dxh.gov.cn/YXLKG_16692/wszl/202108/P020260226354311432623.pdf#page=1",
+    "kind": "public"
+  },
+  "song": {
+    "zh": "湖北党史网 · 宋庆龄汉口旧居",
+    "en": "Hubei Party history archive · Soong Ching Ling’s residence",
+    "url": "https://www.hbdsw.org.cn/jcfb/hsly/202004/t20200428_158797.shtml",
+    "kind": "public"
+  },
+  "office": {
+    "zh": "湖北党史网 · 中共中央机关旧址",
+    "en": "Hubei Party history archive · Former CPC headquarters",
+    "url": "https://www.hbdsw.org.cn/tbgz/30yz/201706/t4586825.shtml",
+    "kind": "public"
+  },
+  "zhan": {
+    "zh": "荆楚网 · 江岸区洞庭街 51 号",
+    "en": "Hubei news archive · 51 Dongting Street",
+    "url": "https://m.cnhubei.com/content/2019-05/20/content_10746464.html",
+    "kind": "public"
+  },
+  "museum": {
+    "zh": "江汉关博物馆 · 老武汉影像记忆",
+    "en": "Jianghanguan Museum · Photographs of old Wuhan",
+    "url": "https://www.jianghan.gov.cn/xwzx/gzdt/jddt/202105/t20210518_1700108.shtml",
+    "kind": "public"
+  },
+  "hsbc": {
+    "zh": "武汉市档案馆 · 英国汇丰银行",
+    "en": "Wuhan Municipal Archives · HSBC",
+    "url": "https://www.whda.org.cn/dawh/whjy/202512/t20251223_2699300.shtml",
+    "kind": "public"
+  },
+  "rebuild": {
+    "zh": "有方 · 建筑地图 29 武汉",
+    "en": "Archiposition · Architectural guide to Wuhan",
+    "url": "https://www.archiposition.com/items/20180620111346",
+    "kind": "public"
+  },
+  "packing": {
+    "zh": "武汉文明网 · 武汉平和打包厂",
+    "en": "Wuhan Civic Network · The Pinghe works",
+    "url": "https://hbwh.wenming.cn/sense_wh/202010/t20201014_6758157.html",
+    "kind": "public"
+  },
+  "orthodox": {
+    "zh": "晴川阁管理处 · 万里茶道汉口遗址",
+    "en": "Qingchuan Pavilion · Hankou sites along the Tea Road",
+    "url": "https://www.qcgmuseum.com/view/211.html",
+    "kind": "public"
+  },
+  "route": {
+    "zh": "武汉市政府 · 万里茶道遗产点及保护沿革",
+    "en": "City of Wuhan · Tea Road listing and conservation",
+    "url": "https://www.wuhan.gov.cn/zjwh/whly/202205/t20220524_1976148.shtml",
+    "kind": "public"
+  },
+  "hq": {
+    "zh": "武汉文明网 · 武汉中共中央机关旧址纪念馆",
+    "en": "Wuhan Civic Network · Headquarters museum",
+    "url": "https://hbwh.wenming.cn/zt2023/gjblr/tzgzb/202305/t20230512_8092769.html",
+    "kind": "public"
+  },
+  "year": {
+    "zh": "国家公园网 · 湖北国保汇编（二手资料）",
+    "en": "GJGY heritage directory · Secondary chronology",
+    "url": "https://gjgy.com/wenbaocnhb.html",
+    "kind": "public"
+  },
+  "bank": {
+    "zh": "荆楚网 · 江岸区国保建筑",
+    "en": "Hubei news archive · Listed buildings in Jiang’an",
+    "url": "https://wh.cnhubei.com/gygs/201508/t3364542.shtml",
+    "kind": "public"
+  },
+  "book": {
+    "zh": "武汉出版社《汉口五国租界》· 东正教堂、巴公公寓",
+    "en": "Wuhan Publishing House · Hankou’s Five Concessions",
+    "url": "https://www.whcbs.com/Upload/BookReadFile/202004/8bcbb02411c04eb6b90f150e861056bb.pdf#page=161",
+    "kind": "public"
+  },
+  "navy": {
+    "zh": "武汉出版社《汉口五国租界》· 美国海军青年会",
+    "en": "Wuhan Publishing House · The US Navy YMCA",
+    "url": "https://www.whcbs.com/Upload/BookReadFile/202004/8bcbb02411c04eb6b90f150e861056bb.pdf#page=162",
+    "kind": "public"
+  },
+  "church": {
+    "zh": "荆楚网 · 武汉教堂巡访",
+    "en": "Hubei news archive · Churches of Wuhan",
+    "url": "https://wh.cnhubei.com/bxs/201404/t2904928.shtml",
+    "kind": "public"
+  },
+  "line1": {
+    "zh": "江岸区政府 · 区内轨道交通站点（规划资料）",
+    "en": "Jiang’an District · Line 1 stations in the district plan",
+    "url": "https://www.jiangan.gov.cn/jaxxw/zfxxgk/fdzdgk/ghjh/lsgh/202110/t20211026_1819408.shtml",
+    "kind": "public"
+  },
+  "draft": {
+    "zh": "B·60 演示方案 · 拟定住宿须知（未经酒店确认）",
+    "en": "B·60 demo · Proposed policy, pending hotel confirmation",
+    "kind": "draft",
+    "path": "shared/bagong_guest_guide.json"
+  }
+}

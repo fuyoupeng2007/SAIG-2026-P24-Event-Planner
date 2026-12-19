@@ -1,0 +1,38 @@
+.events .eagent .round-log{
+ display:block;padding:9px 14px;margin:0 0 14px;
+ border:1px solid #fff2e526;border-radius:12px;background:#2b143856;
+ font-size:13px;color:#f8e8f2;
+}
+.round-tools,.round-count,.round-log summary{display:flex;align-items:center;gap:8px}
+.round-tools{justify-content:space-between;flex-wrap:wrap;gap:0 8px}
+.round-count{font-weight:600;font-variant-numeric:tabular-nums}
+.round-count strong{font-size:23px;line-height:1.25;color:#ffbe87}
+.events .round-tools button{padding:7px 0;font-weight:400}
+.events .eagent .round-log details{max-height:none;overflow:visible}
+.round-log summary{padding:9px 0;cursor:pointer;list-style:none}
+.round-log summary::-webkit-details-marker{display:none}
+.round-log summary svg{margin-left:auto;flex:none}
+.round-log details[open]>summary svg{transform:rotate(180deg)}
+.round-log>details{margin:5px 0 -6px;border-top:1px solid #fff2e526}
+.round-list{max-height:min(42vh,340px);overflow:auto;overscroll-behavior:contain;scrollbar-color:#aa829e transparent}
+.round-list details{border-top:1px solid #fff2e51a}
+.round-list summary b{flex:none}
+.round-list summary span{color:#fff3ed;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.events .eagent .round-storage{font-size:12px;line-height:1.6;color:#e8d5e4;margin:4px 0 2px}
+.round-list p{background:transparent;border:0;padding:0}
+.events .eagent .round-list details p{margin:0 0 10px;padding-left:10px;border-left:2px solid #f3c7a552}
+.round-list p b{color:#ffcdab}
+@media(max-width:360px){
+ .eagent .agent-title{flex-wrap:wrap}
+ .events .eagent .round-log{padding-inline:10px}
+}
+
+.events .eagent .agent-title{flex-wrap:wrap}
+.events .eagent .brain-mode button{padding-inline:8px;white-space:nowrap}
+.events .eagent .voice-brief{margin:10px 0 15px}
+.events .eagent .voice-brief .voice-start{color:#371d40}
+.events .eagent .voice-brief :is(.voice-import,.voice-cancel){color:#4d3159}
+@media(max-width:405px){.events .eagent .brain-mode{margin:4px 0;flex-basis:100%;justify-content:space-around}}
+
+.events .eagent .voice-follow .voice-start{min-height:34px;padding:7px 12px;border-radius:17px;font-size:13px}
+.events .eagent .voice-follow[data-phase=idle]{margin:9px 0}

@@ -1,0 +1,36 @@
+﻿.events .gallery24 .poster-open{padding:9px 12px;border-radius:9px;background:#ffeadc;color:#783c26}
+.gallery24 .poster-display{grid-template-columns:minmax(0,1fr)}
+.poster-sheet{position:relative;width:min(100%,355px)}
+.gallery24 .poster-sheet canvas{display:block;width:100%;box-shadow:0 8px 22px #35173126}
+.poster-outline{position:absolute;pointer-events:none;border-radius:2px;outline:2px solid #fff;box-shadow:0 0 0 4px #623f68b0}
+.poster-hint,.poster-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 10px;font-size:12px;color:#736677}
+.poster-hint{margin:11px 0 -3px}
+.events .poster-dialog{width:min(94vw,814px);padding:24px;max-height:94dvh;background:white}
+.poster-workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:26px}
+.poster-proof{background:#f4efea;padding:18px;border-radius:13px;display:grid;place-items:center;grid-template-columns:minmax(0,1fr)}
+.poster-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:20px}
+.events .poster-options button{position:relative;border-radius:8px;font-size:13px;background:#f6f2f6;padding:10px 0}
+.events .poster-options button[aria-pressed=true]{background:#432b53;color:white}
+.poster-options button[data-custom=true]::after{content:"";height:6px;width:6px;border-radius:50%;background:#f78048;position:absolute;top:5px;right:6px}
+.events .poster-row label{color:var(--plum);margin:0;font-weight:600;font-size:15px}
+.events .poster-dialog input{font-size:16px;margin:8px 0}
+.events .poster-dialog input:focus{outline:2px solid #805789;outline-offset:1px}
+.events .poster-row button{font-size:13px;color:#783c26;padding:5px 0;gap:5px}
+.events .poster-dialog p{font-size:13px;margin:9px 0 0}
+.events .poster-dialog [role=alert]{color:#a53126}
+.events .poster-dialog .modal-controls{margin-top:14px;padding-top:14px}
+@media(max-width:690px){
+ .events .poster-dialog{width:min(96vw,470px);padding:14px}
+ .poster-workspace{grid-template-columns:minmax(0,1fr);gap:12px}
+ .events .poster-dialog .esection{margin-bottom:10px}
+ .poster-proof{padding:10px}
+ .poster-proof .poster-sheet{width:min(100%,28dvh)}
+ .poster-options{margin-bottom:10px}
+ .events .poster-dialog p{font-size:12px;margin-top:5px}
+ .events .poster-dialog .modal-controls{margin-top:9px;padding-top:9px}
+}
+@media(max-width:365px){
+ .events .gallery24 .poster-open{padding:8px;font-size:12px}
+ .gallery24 .esection{gap:4px;flex-wrap:wrap}
+ .events .gallery24 .poster-strip button{font-size:10px;white-space:normal;padding-inline:0}
+}

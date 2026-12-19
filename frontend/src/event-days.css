@@ -1,0 +1,43 @@
+.events dialog.schedule-dialog{box-sizing:border-box;width:min(750px,94vw);max-width:94vw;max-height:90dvh;overflow:auto;overscroll-behavior:contain;padding:25px;border-radius:22px}
+.events .schedule-dialog form{display:block;margin-top:14px}
+.events .schedule-save{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:10px;position:sticky;bottom:-25px;background:#fffdfb;padding:12px 0 16px;border-top:1px solid #ebdeda;z-index:1}
+.events .schedule-save p{width:100%;margin:0}
+.events .schedule-save button{margin:0;width:auto;min-width:110px}
+.events .event-title button.edit-schedule{color:#733f72;background:#f1e8f3}
+.events .slot-picker{margin:0 0 18px;min-width:0}
+.events .slot-choices{display:flex;overflow-x:auto;gap:9px;padding:0 0 7px;scrollbar-width:thin}
+.events .slot-choices button{flex:none;display:grid;text-align:left;justify-items:start;gap:3px;padding:10px 16px;border:1px solid #e4d9e2;border-radius:14px;color:#664763;background:#fff;line-height:1.5}
+.events .slot-choices button[aria-pressed=true]{background:#553055;color:#fff;border-color:#553055}
+.events .slot-choices span{font-size:12px}
+.events .slot-choices b{font-size:15px;font-variant-numeric:tabular-nums}
+.events .slot-picker small,.events .calendar-slots{font-size:13px;color:#765f74;letter-spacing:normal}
+.events .calendar-slots summary{cursor:pointer}
+.events .calendar-slots p{max-height:180px;overflow:auto}
+.events .reminder-tools label.calendar-lead{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-size:13px;margin:12px 0 0}
+.events .reminder-tools .calendar-lead select{font-size:13px;width:auto;margin:0;padding:7px}
+.events .etask time{overflow-wrap:anywhere}
+@media(max-width:650px){
+ .events dialog.schedule-dialog{padding:16px}
+ .events .schedule-save{bottom:-16px}
+ .events .schedule-save button{flex:1;min-width:0}
+ .events .esub span{white-space:normal}
+}
+
+.events .eticket{flex-wrap:wrap;row-gap:7px}
+.events .eticket>div{min-width:145px}
+.events .eticket .ticket-email{font-size:13px;color:#6f586b;overflow-wrap:anywhere}
+.events .ticket-extra{display:flex;gap:14px;flex-basis:100%}
+.events .ticket-extra button{font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.events .ticket-draft{width:min(520px,92vw);max-height:90dvh;overflow:auto}
+.events .ticket-draft textarea{min-height:130px}
+.events .draft-buttons{display:flex;gap:8px;flex-wrap:wrap}
+.events .draft-buttons button{padding:7px 10px;border-radius:8px;color:#633365;background:#f6f1f7;font-size:13px}
+.events .ticket-draft a{text-decoration:none;display:inline-flex;align-items:center;gap:6px;margin:6px 0 8px}
+.events .ticket-draft .draft-buttons button{display:inline-flex;align-items:center;gap:5px}
+.events .ticket-draft form,.events .ticket-draft input,.events .ticket-draft textarea{min-width:0}
+.events .ticket-draft p:last-child{margin-bottom:0}
+
+.events .ticket-extra{flex-wrap:wrap}
+.events .ticket-extra>button{display:inline-flex;align-items:center;gap:5px}
+.events .ticket-stack .esection{flex-wrap:wrap;gap:10px}
+.events .reg-mail label.agree+.agree{margin-top:10px}

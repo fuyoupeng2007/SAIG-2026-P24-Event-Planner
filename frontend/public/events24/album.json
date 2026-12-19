@@ -1,0 +1,51 @@
+{
+  "photos": [
+    {
+      "id": "sample-1",
+      "subject": "摄影器材",
+      "layout": "横幅",
+      "tone": "橙棕色为主，整体偏暗",
+      "action": "有人举起相机取景",
+      "caption": "有人举起相机取景。",
+      "thumb": "/events24/scene1.jpg",
+      "alternatives": [],
+      "sample": true,
+      "uncertain": false,
+      "actionUncertain": false
+    },
+    {
+      "id": "sample-2",
+      "subject": "摄影展览",
+      "layout": "横幅",
+      "tone": "蓝色为主，明暗适中",
+      "action": "有人在展厅里观看作品",
+      "caption": "有人在展厅里观看作品。",
+      "thumb": "/events24/scene2.jpg",
+      "alternatives": [],
+      "sample": true,
+      "uncertain": false,
+      "actionUncertain": false
+    },
+    {
+      "id": "sample-3",
+      "subject": "演讲讲座",
+      "layout": "横幅",
+      "tone": "橙棕色为主，明暗适中",
+      "action": "有人面向听众作分享",
+      "caption": "有人面向听众作分享。",
+      "thumb": "/events24/scene3.jpg",
+      "alternatives": [],
+      "sample": true,
+      "uncertain": false,
+      "actionUncertain": false
+    }
+  ],
+  "notes": "",
+  "source": "local",
+  "report": {
+    "headline": "光影之间 · 摄影展现场",
+    "overview": "这些示例照片来自不同场合。有人举起相机取景，有人在展厅里观看作品，还有人面向听众作分享。",
+    "curation": "「摄影器材」橙棕色为主，整体偏暗。「摄影展览」蓝色为主，明暗适中。可以把两幅作品并列展示，让观众比较光线和色彩如何改变观看感受。",
+    "next": "请观众在「摄影器材」和「摄影展览」中各选一个细节，写下“我第一眼看到了什么”，把两条便签贴在对应照片旁。"
+  }
+}

@@ -1,0 +1,61 @@
+.events{--plum:#372146;--coral:#ff6542;min-height:100dvh;background:#f5f3f0;color:var(--plum);font:15px "Segoe UI","Microsoft YaHei",sans-serif}
+.etop,.esub,.esub span,.eintro,.etabs,.esection,.eticket,.etoast,.etop b,.agree{display:flex;align-items:center;gap:15px}
+.etop{background:var(--plum);color:#fff9ea;padding:17px max(4vw,(100vw - 1190px)/2);gap:24px}
+.etop b{font-size:21px;letter-spacing:1px}
+.etop b svg{color:#ffb16b}
+.etop span{margin-right:auto;color:#dacfe2;font-size:14px}
+.etop a{font-size:14px}
+.etop a:hover{color:#ffcf94}
+.events button{color:inherit;font-weight:600;font-size:14px}
+.events .eprimary,.events .esecond{border-radius:9px;padding:13px 20px;background:var(--plum);color:#fffaf3}
+.events .esecond{background:#f2ecf3;color:var(--plum);margin:8px}
+.etop .eprimary,.eprep .eprimary{background:#ffb077;color:#321c41}
+.events button:hover{filter:brightness(.92);text-decoration:underline}
+.eshell{width:min(1190px,92%);margin:auto;padding:34px 0}
+.eintro,.esection{justify-content:space-between}
+.events small{font:600 12px "Segoe UI",sans-serif;letter-spacing:2px;color:#a5452f}
+.eintro h1{margin:9px 0 14px;font:bold clamp(30px,3vw,44px) var(--serif);letter-spacing:.02em}
+.esub{flex-wrap:wrap;gap:8px 22px;color:#655b67;font-size:14px}
+.esub span{gap:7px}
+.estat{min-width:172px;border-left:1px solid #d4c7da;padding-left:28px;display:grid;gap:5px;font-size:14px}
+.estat b{font-size:32px}
+.estat i,.etask i{font-size:13px;font-weight:400;font-style:normal}
+.estat progress{accent-color:var(--coral);height:9px;width:100%}
+.etabs{margin:30px 0 23px;gap:32px;border-bottom:1px solid #dfd9e0}
+.etabs button{padding:14px 4px 16px;color:#76697a;border-bottom:3px solid transparent;font-size:16px}
+.etabs button small{font-size:11px;color:inherit}
+.etabs button[aria-pressed=true]{color:var(--plum);border-bottom-color:var(--coral)}
+.etabs button[aria-pressed=true] small{color:#a5452f}
+.egrid{display:grid;grid-template-columns:1.6fr 1fr;gap:22px;align-items:start}
+.ereverse{grid-template-columns:1fr 1.35fr}
+.events section{background:#fff;border:1px solid #e7e0de;border-radius:18px;padding:26px 30px;min-width:0}
+.events h2{font:600 24px var(--serif);margin:6px 0 14px}
+.events p,.ecopy{font-size:14px;line-height:1.75;color:#685e6e;margin:7px 0 14px;overflow-wrap:anywhere}
+.esection{margin-bottom:10px}
+.esection button{color:#8b412c}
+.etask{display:grid;grid-template-columns:120px 1fr;border-top:1px solid #eee9ea;padding:18px 0}
+.etask time{color:#99432e;font-size:14px;font-weight:600}
+.etask i{padding:3px 10px;border-radius:6px;background:#f6f1eb;margin-left:10px}
+.etask p,.eticket p{margin-bottom:0}
+.events .eprep{background:#432b53;color:#fff6e5}
+.eprep small{color:#ffb077}
+.eprep p{color:#eee4ed;margin-bottom:18px}
+.eprep h2{margin:10px 0 24px}
+.events .eposter{background:#e2d9d2;padding:18px;display:grid;place-items:center}
+.eposter canvas{width:100%;max-width:399px;display:block;box-shadow:0 8px 20px #38244020}
+.ecopy{white-space:pre-wrap;padding:22px;background:#faf6ee;color:var(--plum);line-height:2;font-size:16px;border-radius:12px;margin:20px 0}
+.events label{display:block;font-size:14px;margin-bottom:16px}
+.events .agree{display:flex;gap:8px;line-height:1.6}
+.events input[type=checkbox]{width:18px;height:18px;flex:none;accent-color:var(--plum);margin:0}
+.events select,.events textarea,.events input{padding:11px;border-radius:9px;margin-top:7px;border:1px solid #d6cadb;width:100%;display:block}
+.eticket{border-top:1px solid #ede6ec;padding:18px 0}
+.eticket div{flex:1}
+.eticket button{color:#773d35}
+.eticket button:disabled{color:#185744;opacity:1}
+.etoast{background:#ffe5be;margin:0 0 18px;border-radius:11px;padding:14px 20px;font-size:14px}
+.etoast button{margin-left:auto;flex:none}
+.events .erecap{max-width:800px;margin:auto}
+.events .efoot{text-align:center;font-size:12px;color:#716878;margin-top:25px}
+@media(max-width:850px){.egrid{grid-template-columns:1fr}.etop span,.etop a{display:none}.etop b{margin-right:auto}.estat{min-width:100px}.eshell{padding-top:20px}.etabs{gap:15px;justify-content:space-between;margin:16px 0}.etabs button small{display:none}.etabs button{font-size:14px;padding:12px 0}.etask{grid-template-columns:1fr;gap:9px}.events section{padding:20px}.eticket{flex-wrap:wrap}.eintro{align-items:start}.esub span{font-size:12px}.eintro small{letter-spacing:.5px;font-size:10px}}
+@media(max-width:540px){.events .eprimary,.events .esecond{padding:12px}.etop{gap:8px}.events .estat{display:none}.etabs{gap:5px}.events h2{font-size:21px}.events .esecond{margin:8px 2px}.eticket{gap:10px}.events .ecopy{font-size:14px;padding:14px}.esub{display:grid}.eticket button{font-size:13px}.eticket b{font-size:13px}}
+@media print{.events .etop,.events .eintro,.events .etabs,.erecap button,.events .efoot,.etoast{display:none}.events,.events .ecopy{background:white}.events .erecap{border:none;padding:0}.erecap .ecopy{font-size:14px;line-height:1.45}}

@@ -1,0 +1,43 @@
+.events .api-link i{font-style:normal;}
+.events .api-link{padding:8px 13px;border:1px solid #ffffff52;border-radius:9px;color:#fff9eb;white-space:nowrap}
+.events .api-link:hover{background:#ffffff12}
+.events .activity-api{width:min(94vw,660px);max-height:91dvh;padding:26px 30px;overflow:auto;background:#fff;box-shadow:0 22px 76px #24132d40}
+.activity-api .api-top,.activity-api h2,.api-tabs,.api-status,.api-actions,.api-status span,.api-endpoint{display:flex;align-items:center;gap:10px}
+.activity-api .api-top,.api-status{justify-content:space-between}
+.events .activity-api h2{margin:0}
+.api-top>button,.api-endpoint button{padding:6px}
+.api-status{margin-top:18px;font-size:13px}
+.api-status span{color:#98512d}
+.api-status span::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.api-status span[data-state="ready"]{color:#1c7254}
+.activity-api p{margin:12px 0}
+.events .api-status button,.events .api-tabs button{font-size:13px;color:#633c69}
+.activity-api code,.activity-api pre{font:13px/1.6 Consolas,monospace;overflow-wrap:anywhere}
+.activity-api code{color:#59325d}
+.api-endpoint{padding:10px 14px;border-radius:9px;background:#f5f2f5}
+.api-endpoint code{flex:1;min-width:0}
+.api-endpoint b{font-size:12px;color:#9b3b1f;letter-spacing:.04em}
+.api-tabs{margin-top:16px;gap:16px}
+.events .api-tabs button{border-bottom:2px solid transparent;padding:8px 0}
+.events .api-tabs button[aria-pressed=true]{border-color:var(--coral);color:#351c44}
+.api-tabs button:last-child{margin-left:auto}
+.activity-api pre{white-space:pre-wrap;color:#fbf2dc;background:#392241;padding:14px 16px;border-radius:10px;max-height:22dvh;overflow:auto;margin-top:6px}
+.activity-api summary{font-size:14px;color:#713f65;cursor:pointer}
+.activity-api .api-actions{flex-wrap:wrap;gap:12px 20px;margin-top:22px}
+.activity-api .api-actions a{color:#633c69;text-decoration:underline;text-underline-offset:4px;font-size:14px}
+.events .api-note{margin:10px 0 0;color:#633c69}
+@media(max-width:620px){
+ .events .activity-api{padding:20px 16px}
+ .activity-api .api-tabs{gap:10px}
+ .events .api-link{padding:9px 10px;font-size:12px;gap:4px}
+ .events .api-link svg{display:none}
+ .events .etop b{font-size:18px;gap:6px}
+ .events .etop .eprimary{padding:10px}
+}
+@media(max-width:400px){
+ .events .api-link i{display:none}
+ .events .etop{gap:6px}
+ .events .etop b{font-size:16px}
+ .events .etop .eprimary{font-size:13px;gap:3px;padding:10px 7px}
+}
+

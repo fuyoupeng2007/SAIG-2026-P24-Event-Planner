@@ -1,0 +1,474 @@
+[
+  {
+    "id": "01",
+    "district": "武汉市江岸区",
+    "zh": "巴公房子",
+    "en": "Bagong House",
+    "aliases": [
+      "巴公邸",
+      "巴公公寓",
+      "bagong",
+      "ba gong"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "酒店导航可用武汉市江岸区洞庭街73号。建筑修缮项目范围另记为鄱阳街74–86号。",
+        "en": "For the hotel, use 73 Dongting Street, Jiang’an, Wuhan. The restoration project also covers 74–86 Poyang Street.",
+        "source_ids": [
+          "site",
+          "pin"
+        ],
+        "uncertain_notes": "工程范围与酒店定位不同。"
+      },
+      {
+        "id": "date",
+        "zh": "巴公房子于1910年建成。市政府报道记载1901年始建，《汉口五国租界》记载1909年投资兴建，确切动工时间仍有疑义。",
+        "en": "Bagong House was completed in 1910. The city dates the start to 1901, while a local history records the investment in 1909. The exact start date remains uncertain.",
+        "source_ids": [
+          "revival",
+          "tea",
+          "book"
+        ],
+        "uncertain_notes": "投资不等于动工。"
+      },
+      {
+        "id": "origin",
+        "zh": "俄国茶商巴诺夫兄弟合建了巴公房子。",
+        "en": "The Banov brothers, Russian tea merchants, built Bagong House together.",
+        "source_ids": [
+          "revival"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "style",
+        "zh": "巴公房子采用砖木结构，红砖外墙带有古典复兴风格。",
+        "en": "Bagong House pairs brick and timber construction with a red-brick façade in the Classical Revival style.",
+        "source_ids": [
+          "revival"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "design",
+        "zh": "《武汉文史资料》记有两种说法，设计者或为景明洋行，或为俄国工程师，尚无定论。",
+        "en": "Two attributions survive. A Wuhan historical journal credits either the architectural firm known in Chinese as Jingming Yanghang or a Russian engineer. The designer’s identity remains uncertain.",
+        "source_ids": [
+          "design"
+        ],
+        "uncertain_notes": "并列两说，不作定论。"
+      },
+      {
+        "id": "city",
+        "zh": "1993年，巴公房子入选武汉市首批一级优秀历史建筑。",
+        "en": "In 1993, Bagong House was among the first buildings in Wuhan to receive the city’s Grade I heritage designation.",
+        "source_ids": [
+          "route"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "road",
+        "zh": "2019年，巴公房子作为万里茶道遗产点列入中国世界文化遗产预备名单。",
+        "en": "In 2019, China included Bagong House on its tentative World Heritage list as part of the Tea Road.",
+        "source_ids": [
+          "route"
+        ],
+        "uncertain_notes": "预备名单不等于正式列入世界遗产。"
+      },
+      {
+        "id": "province",
+        "zh": "2021年，巴公房子列入第八批湖北省文物保护单位。",
+        "en": "Hubei listed Bagong House in its eighth group of protected sites in 2021.",
+        "source_ids": [
+          "route"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "reuse",
+        "zh": "2024年，修缮后的巴公房子变身武汉风貌巴公邸酒店。",
+        "en": "In 2024, the restored building took on a new life as a boutique hotel.",
+        "source_ids": [
+          "hotel"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "district": "武汉市江岸区",
+    "zh": "八七会议会址",
+    "en": "August 7 Meeting Site",
+    "aliases": [
+      "八七会议",
+      "august seventh meeting"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "鄱阳街139号，原三教街41号。",
+        "en": "139 Poyang Street, formerly 41 Sanjiao Street.",
+        "source_ids": [
+          "aug"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "date",
+        "zh": "会址所在的怡和新房建于1920年。",
+        "en": "The apartment complex that housed the meeting was built in 1920.",
+        "source_ids": [
+          "aug"
+        ],
+        "uncertain_notes": "与会议年份区分。"
+      },
+      {
+        "id": "protection",
+        "zh": "1982年列为全国重点文物保护单位。",
+        "en": "The site gained national protection in 1982.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "district": "武汉市江岸区",
+    "zh": "汉口华俄道胜银行旧址",
+    "en": "Former Russo-Chinese Bank, Hankou",
+    "aliases": [
+      "华俄道胜银行",
+      "宋庆龄汉口旧居",
+      "宋庆龄旧居",
+      "russo-chinese bank",
+      "soong ching ling"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "沿江大道162号，也是宋庆龄汉口旧居。",
+        "en": "The building at 162 Yanjiang Avenue was also Soong Ching Ling’s home in Hankou.",
+        "source_ids": [
+          "district",
+          "song"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "date",
+        "zh": "湖北党史网记载银行建筑建于1896年。",
+        "en": "The Hubei Party history archive dates the bank building to 1896.",
+        "source_ids": [
+          "song"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "protection",
+        "zh": "2019年以汉口近代建筑群组成部分的身份列入国保名录。",
+        "en": "The district register records national protection from 2019 as part of Hankou’s historic building group.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "district": "武汉市江岸区",
+    "zh": "汉口中共中央机关旧址",
+    "en": "Former CPC Central Committee Headquarters, Hankou",
+    "aliases": [
+      "武汉中共中央机关旧址",
+      "中共中央机关旧址",
+      "cpc headquarters"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "纪念馆资料列胜利街165–169号。党史资料另列原四民街61、62号，区名录记胜利街163号。",
+        "en": "The museum profile lists 165–169 Shengli Street. The party archive gives the former address as 61–62 Simin Street. The district register lists 163 Shengli Street.",
+        "source_ids": [
+          "hq",
+          "office",
+          "district"
+        ],
+        "uncertain_notes": "门牌记录不同。"
+      },
+      {
+        "id": "date",
+        "zh": "纪念馆介绍记载始建于1919年。",
+        "en": "The museum profile dates the start of construction to 1919.",
+        "source_ids": [
+          "hq"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "protection",
+        "zh": "2013年列为全国重点文物保护单位。",
+        "en": "The site gained national protection in 2013.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "district": "武汉市江岸区",
+    "zh": "詹天佑故居",
+    "en": "Former Residence of Zhan Tianyou",
+    "aliases": [
+      "詹天佑",
+      "zhan tianyou"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "荆楚网列洞庭街51号（原鄂哈路9号），区名录列65号。",
+        "en": "A local news account gives 51 Dongting Street, formerly 9 Eha Road. The district register gives number 65.",
+        "source_ids": [
+          "district",
+          "zhan"
+        ],
+        "uncertain_notes": "门牌不一，请核对场馆公告。"
+      },
+      {
+        "id": "date",
+        "zh": "荆楚网记1912年建，另有名录汇编记1913年建成。",
+        "en": "A local report dates construction to 1912. A heritage directory gives 1913 as the completion year.",
+        "source_ids": [
+          "zhan",
+          "year"
+        ],
+        "uncertain_notes": "不将开建与完工混同。"
+      },
+      {
+        "id": "protection",
+        "zh": "2001年列为全国重点文物保护单位。",
+        "en": "The residence gained national protection in 2001.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "district": "武汉市江岸区",
+    "zh": "汉口汇丰银行大楼",
+    "en": "HSBC Building, Hankou",
+    "aliases": [
+      "汇丰银行",
+      "hsbc"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "区文保名录列沿江大道143号。",
+        "en": "The district register lists 143 Yanjiang Avenue.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "date",
+        "zh": "有方记1913年重建，市档案馆记1920年一、二期完工。江汉关博物馆图说另记1917年。",
+        "en": "An architectural guide dates rebuilding to 1913. City archives place completion of phases one and two in 1920. A museum caption gives 1917.",
+        "source_ids": [
+          "rebuild",
+          "hsbc",
+          "museum"
+        ],
+        "uncertain_notes": "工程分期与图说有别。"
+      },
+      {
+        "id": "protection",
+        "zh": "2006年作为汉口近代建筑群的一部分获国家级保护。",
+        "en": "It gained national protection in 2006 as part of Hankou’s historic building group.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "district": "武汉市江岸区",
+    "zh": "汉口横滨正金银行大楼",
+    "en": "Yokohama Specie Bank Building, Hankou",
+    "aliases": [
+      "横滨正金银行",
+      "正金银行",
+      "yokohama specie bank"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "荆楚网列南京路2号（沿江大道129号），区名录列沿江大道144号。",
+        "en": "A local report lists 2 Nanjing Road (129 Yanjiang Avenue). The district register gives 144 Yanjiang Avenue.",
+        "source_ids": [
+          "bank",
+          "district"
+        ],
+        "uncertain_notes": "沿江大道门牌存在冲突。"
+      },
+      {
+        "id": "date",
+        "zh": "江汉关博物馆图说记1921年建成。",
+        "en": "The museum dates completion to 1921.",
+        "source_ids": [
+          "museum"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "protection",
+        "zh": "2006年作为汉口近代建筑群的一部分获国家级保护。",
+        "en": "It gained national protection in 2006 as part of Hankou’s historic building group.",
+        "source_ids": [
+          "bank",
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "district": "武汉市江岸区",
+    "zh": "平和打包厂旧址",
+    "en": "Former Pinghe Packing Works",
+    "aliases": [
+      "平和打包厂",
+      "pinghe"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "厂址在青岛路10号一带，区名录列10–12号。",
+        "en": "The works stand at 10 Qingdao Road. The district listing covers numbers 10–12.",
+        "source_ids": [
+          "packing",
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "date",
+        "zh": "1905年初建，后来多次扩建。",
+        "en": "The works were first built in 1905 and expanded in stages.",
+        "source_ids": [
+          "packing"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "protection",
+        "zh": "旧址获评市优秀历史建筑，2011年列为市级文保单位，亦受武汉市一级工业遗产保护。",
+        "en": "Wuhan recognises the works as a historic building and Grade I industrial heritage. Municipal protection dates to 2011.",
+        "source_ids": [
+          "packing",
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "district": "武汉市江岸区",
+    "zh": "汉口东正教堂",
+    "en": "Hankou Orthodox Church",
+    "aliases": [
+      "东正教堂",
+      "阿列克桑德聂夫堂",
+      "orthodox church",
+      "alexander nevsky"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "教堂位于鄱阳街与天津路口。区名录记鄱阳街38号，荆楚网另记48号。",
+        "en": "The church stands at Poyang Street and Tianjin Road. The district lists 38 Poyang Street, while a local report gives number 48.",
+        "source_ids": [
+          "book",
+          "district",
+          "church"
+        ],
+        "uncertain_notes": "门牌不一。"
+      },
+      {
+        "id": "date",
+        "zh": "《汉口五国租界》记1885年建成砖木教堂。晴川阁资料记1893年新堂落成，区名录列1892–1895年。",
+        "en": "A local history describes a brick-and-timber church in 1885. Qingchuan Pavilion dates the new church to 1893. The district gives a range of 1892–1895.",
+        "source_ids": [
+          "book",
+          "orthodox",
+          "district"
+        ],
+        "uncertain_notes": "分清前身与新堂。"
+      },
+      {
+        "id": "protection",
+        "zh": "区名录记2014年获湖北省级保护。",
+        "en": "The district register records provincial protection from 2014.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "district": "武汉市江岸区",
+    "zh": "汉口美国海军青年会旧址",
+    "en": "Former US Navy YMCA, Hankou",
+    "aliases": [
+      "美国海军青年会",
+      "us navy ymca"
+    ],
+    "facts": [
+      {
+        "id": "address",
+        "zh": "黎黄陂路10号。",
+        "en": "10 Lihuangpi Road.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      },
+      {
+        "id": "date",
+        "zh": "区名录记1913年，《汉口五国租界》记1915年在此设俱乐部。",
+        "en": "The district dates the building to 1913. A local history records the club’s establishment here in 1915.",
+        "source_ids": [
+          "district",
+          "navy"
+        ],
+        "uncertain_notes": "1913–1915 两项记载所指不同，不能推出工期。"
+      },
+      {
+        "id": "protection",
+        "zh": "2008年列为湖北省文物保护单位。",
+        "en": "The building gained provincial protection in 2008.",
+        "source_ids": [
+          "district"
+        ],
+        "uncertain_notes": "按所列来源表述，未见该条目的其他确证。"
+      }
+    ]
+  }
+]

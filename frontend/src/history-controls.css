@@ -1,0 +1,18 @@
+.events .event-title .history-button{background:#efe8f2;border-color:#e8dcec;color:#4f295d}
+.events .history-files,.events .history-files label,.events .history-files button{display:flex;align-items:center;gap:6px}
+.events .history-files label,.events .history-files button{color:#674768;white-space:nowrap;font-size:13px;font-weight:600;margin:0;padding:9px 6px;cursor:pointer;position:relative}
+.events .history-files input{position:absolute;inset:0;opacity:0;width:100%;height:100%;padding:0;margin:0;cursor:pointer}
+.events .history-files label:focus-within{outline:2px solid #b24829;outline-offset:1px;border-radius:6px}
+.history-files label:hover{text-decoration:underline}
+.history-files [role=alert]{position:absolute;inset:76px 10px auto auto;max-width:92%;z-index:2;border-radius:9px;padding:12px;background:#fde4ca;color:#832a15;font-size:14px;box-shadow:0 4px 18px #3218321a}
+@media(max-width:880px){
+ .events .history-files svg{display:none}
+ .events .history-files label,.events .history-files button{padding:8px 3px;font-size:12px}
+}
+@media(max-width:390px){
+ .events .history-bar h2{font-size:17px}
+ .events .history-bar h2 svg{display:none}
+ .events .history-bar .history-close{width:25px}
+ .events .history-bar .history-files{gap:2px}
+ .event-title button{padding:8px 10px}
+}

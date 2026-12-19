@@ -1,0 +1,52 @@
+﻿.events .register-stack,.events .ticket-stack{display:grid;min-width:0;gap:18px}
+.events .reminder-tools{padding:22px 26px}
+.tools-heading,.calendar-row,.calendar-row a,.mail-top,.mail-actions,.mail-countdown,.mail-result b,.events .mail-warning{display:flex;align-items:center;gap:9px}
+.events .tools-heading h2{margin:0;font-size:21px}
+.reminder-tools .tools-heading svg,.calendar-row a{color:#834530}
+.reminder-tools .calendar-row,.mail-actions{flex-wrap:wrap;gap:10px 15px}
+.events .reminder-tools .eprimary,.events .demo-reminder{padding:10px 14px;font-size:13px}
+.calendar-row a{font-weight:600;font-size:13px;gap:3px;text-decoration:underline;text-underline-offset:4px}
+.events .reminder-tools .tools-helper,.events .reminder-tools .check-mail,.events .mail-actions span{font-size:12px;color:#766275}
+.mail-top{justify-content:space-between;border-top:1px solid #eee5e1;padding-top:19px;margin-top:14px}
+.events .reminder-tools .check-mail{background:#f6f0f4;border-radius:15px;padding:7px 9px;gap:6px}
+.reminder-tools .mail-actions{margin-top:10px}
+.events .demo-reminder{border-radius:9px;color:#502856;background:#f1e9f4}
+.events .mail-setup{margin:0 0 14px;max-height:none;border:none;background:transparent;padding:0;color:#66405d}
+.events .mail-setup summary{color:#803e25;font-size:13px;text-decoration:underline;text-underline-offset:4px;font-weight:600;list-style:none}
+.events .mail-setup p{font-size:13px;line-height:1.65;margin:9px 0}
+.mail-setup code{display:block;padding:10px;background:#f9f4ee;border-radius:7px;overflow-wrap:anywhere}
+.mail-confirm,.mail-result:not(:empty),.mail-countdown{padding:14px 16px;border-radius:11px;background:#fff2dc;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.events .mail-result:not(:empty){background:#f6f0f5;margin-top:12px}
+.events .mail-result[data-phase=accepted]{background:#e8f7ee;color:#155e48}
+.events .mail-result[data-phase=error]{background:#fff0e9;color:#9c341b}
+.events .mail-confirm p,.events .mail-result p{margin:5px 0 0;font-size:13px}
+.mail-countdown strong{font:700 32px var(--serif);min-width:28px;font-variant-numeric:tabular-nums;color:#934426}
+.mail-countdown span{display:block;font-size:12px;color:#765649}
+.mail-countdown button{margin-left:auto;flex:none;text-decoration:underline}
+@media(max-width:960px){.events .ereverse{grid-template-columns:1fr}.events .reminder-tools{padding:20px}.mail-countdown{padding:12px}.mail-countdown strong{font-size:26px;min-width:20px}}
+@media(max-width:430px){.reminder-tools .calendar-row .eprimary{width:100%}.events .reminder-tools .tools-heading h2{font-size:19px}.events .reminder-tools .calendar-row,.events .reminder-tools .mail-actions{gap:12px}.events .mail-top{flex-wrap:wrap}.events .mail-countdown [type=button],.events .mail-countdown button{font-size:12px}.events .reminder-tools .eprimary,.events .demo-reminder{padding-inline:10px}}
+
+.events .opt-qq{background:#f8f4f9;border-radius:12px;padding:14px 16px;margin:8px 0 16px}
+.events .opt-qq .agree{margin:0;font-weight:600;font-size:14px}
+.events .opt-qq button,.events .mail-setup a,.events .mail-setup>p>button{font-size:13px;color:#843c26;text-decoration:underline;text-underline-offset:3px}
+.events .opt-qq p,.events .opt-qq button{margin:6px 0 0 25px}
+.events .qq-ticket,.events .mail-setup .qq-feedback{color:#713f60;font-weight:600;font-size:13px}
+.events .mail-setup[open]{padding:15px 16px;background:#faf4ed;border-radius:10px}
+
+.events .qq-recipient{font-size:14px;margin:15px 0 5px;color:#6f556d;overflow-wrap:anywhere}
+.qq-recipient strong{margin-left:6px;letter-spacing:.04em}
+.events .mail-setup label{font-size:13px;margin:0;font-weight:600;min-width:0}
+.events .mail-setup p{padding:0;border:0}
+.events .mail-setup .qq-note{font-size:12px;color:#766275}
+.events .mail-setup :is(input,textarea){min-width:0;background:#fff;font-family:inherit;font-size:14px;line-height:1.45;font-weight:400;box-sizing:border-box}
+.qq-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 4px}
+.events .mail-setup .qq-actions button{padding:11px 13px;border-radius:9px;font-size:13px}
+.events .mail-setup .qq-actions .qq-save{background:#fff;border:1px solid #d8cddb}
+.events .mail-setup .qq-actions .qq-auth{gap:6px;color:#fffaf3;background:var(--plum)}
+.reminder-tools .eticket{flex-wrap:wrap}
+.events>.eshell>.reminder-tools{max-width:800px;margin:16px auto}
+@media(max-width:500px){
+ .events .mail-setup[open]{padding:12px}
+ .events .mail-setup .qq-actions button{width:100%;justify-content:center}
+ .qq-actions{gap:7px}
+}

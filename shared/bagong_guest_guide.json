@@ -1,0 +1,106 @@
+[
+  {
+    "id": "checkin",
+    "zh": "拟定入住时间为15:00起。若您提早抵达，请先向前台确认房间是否备好。",
+    "en": "Under the proposed policy, check-in starts at 3 pm. If you arrive early, please ask reception whether your room is ready.",
+    "source_ids": [
+      "draft"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "draft"
+  },
+  {
+    "id": "checkout",
+    "zh": "拟定退房时间为12:00前。如需延迟退房，请提前联系前台确认。",
+    "en": "The proposed check-out time is noon. Please ask reception in advance if you’d like to stay a little longer.",
+    "source_ids": [
+      "draft"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "draft"
+  },
+  {
+    "id": "breakfast",
+    "zh": "早餐时段拟为07:00–10:30，请向前台确认当天安排。",
+    "en": "Breakfast is provisionally scheduled for 7 to 10:30 am. Please check today’s hours with reception.",
+    "source_ids": [
+      "draft"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "draft"
+  },
+  {
+    "id": "luggage",
+    "zh": "拟提供免费行李寄存。请到前台确认当日是否有空位。",
+    "en": "The proposed policy includes complimentary luggage storage. Please check with reception for space.",
+    "source_ids": [
+      "draft"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "draft"
+  },
+  {
+    "id": "rooms",
+    "zh": "公开报道介绍，酒店约有45间客房，多为套房。实际房态请向前台查询。",
+    "en": "The hotel has around 45 rooms, most of them suites. Reception can check availability for you.",
+    "source_ids": [
+      "rooms"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  },
+  {
+    "id": "bistro",
+    "zh": "巴公小酒馆 Le Marchand 在酒店一楼。用餐前建议向前台确认营业时间。",
+    "en": "You’ll find Le Marchand, the hotel bistro, on the ground floor. Please check opening times with reception.",
+    "source_ids": [
+      "hotel"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  },
+  {
+    "id": "gallery",
+    "zh": "万里茶道展览馆在一楼大巴公中庭旁，可看到青砖茶模具和清代茶刀。参观前请先确认预约安排。",
+    "en": "The Tea Road exhibition is beside the main courtyard on the ground floor. Look for the tea brick moulds and Qing dynasty tea knives. Please check booking arrangements before visiting.",
+    "source_ids": [
+      "gallery"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  },
+  {
+    "id": "hours",
+    "zh": "第三方指南列出的展馆开放时间为10:00–17:00，周一闭馆。请以当天现场公告为准。",
+    "en": "A visitor guide lists the exhibition hours as 10 am to 5 pm, Tuesday to Sunday, with Monday closures. Please check the notice at the entrance for changes.",
+    "source_ids": [
+      "hours"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  },
+  {
+    "id": "nearby",
+    "zh": "从酒店出发，可沿建筑外侧走到黎黄陂路街口。想继续逛老街，可把黎黄陂路10号的美国海军青年会旧址作为下一站。",
+    "en": "Follow the outside of the building to the corner of Lihuangpi Road. For a short heritage walk, look for the former US Navy YMCA at number 10.",
+    "source_ids": [
+      "revival",
+      "district"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  },
+  {
+    "id": "metro",
+    "zh": "从黎黄陂路步行前往大智路站A口，可乘地铁1号线或6号线。交通指南标注约800米，距离随起点而异。1号线另有三阳路站和黄浦路站，步行路线请向前台确认。",
+    "en": "From Lihuangpi Road, walk towards Exit A of Dazhi Road station for Metro Lines 1 and 6. The city guide puts the walk at about 800 metres. For Sanyang Road or Huangpu Road on Line 1, please ask reception for walking directions.",
+    "source_ids": [
+      "walk",
+      "line6",
+      "line1",
+      "revival"
+    ],
+    "uncertain_notes": "按所列来源表述，未见该条目的其他确证。",
+    "kind": "public"
+  }
+]
